@@ -83,25 +83,6 @@ The interactive Recruitment Dashboard provides insights into:
 
 ---
 
-## 📂 Repository Structure
-recruitment-data-analysis-case-study/
-│
-├── excel-solution/
-│ └── Recruitment_Data.xlsx
-│
-├── presentation/
-│ └── Recruitment_Data_Analysis_Presentation.pdf
-│
-├── dashboard-preview/
-│ └── Recruitment_Dashboard.png
-│
-├── documentation/
-│ └── KPI-Definitions.md
-│
-└── README.md
-
----
-
 ## 📷 Dashboard Preview
 Dashboard visualization can be found in the **dashboard-preview** folder.
 
